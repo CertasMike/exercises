@@ -31,7 +31,10 @@ pub fn main() void {
 
     // Please define pointer "p" so that it can point to EITHER foo or
     // bar AND change the value it points to!
-    ??? p: ??? = undefined;
+    // Needs to be var so it can point to EITHER foo or bar.
+    // Needs to be *u8 because the pointer can also change the values stores in foo or bar
+    var p: *u8 = undefined;
+    // var p: *u8 = &foo;
 
     p = &foo;
     p.* += 1;

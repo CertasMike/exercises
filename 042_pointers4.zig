@@ -37,5 +37,7 @@ pub fn main() void {
 // This function should take a reference to a u8 value and set it
 // to 5.
 fn makeFive(x: *u8) void {
-    ??? = 5; // fix me!
+    // ??? = 5; // fix me!
+    // Derefernce the pointer so we can change the value
+    x.* = 5; // fix me!
 }
